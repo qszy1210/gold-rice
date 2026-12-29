@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T09:00:35.081047",
+    "gold_price": 778.9,
+    "gold_price_source": "sge_api",
+    "egg_price": 4.1,
+    "egg_price_source": "100ppi",
+    "egg_price_futures": 2.869,
+    "egg_futures_contract": "JD0",
+    "gold_etf_518880": 7.386,
+    "gold_etf_premium_pct": -5.1739632815509005,
+    "rice_price": null,
+    "gold_egg_ratio": 189.97560975609758,
+    "gold_rice_ratio": null,
+    "errors": [],
+    "ratio_ma20": 197.2033,
+    "ratio_ma20_deviation_pct": -3.6651,
+    "ratio_ma20_count": 20
+  },
+  {
     "date": "2026-12-28",
     "timestamp": "2026-12-28T09:13:22.355779",
     "gold_price": 775.94,
@@ -5632,16 +5651,6 @@
   {
     "date": "2025-12-29",
     "timestamp": "2025-12-29T03:44:40.300356",
-    "gold_price": 1007.0,
-    "egg_price": 3.125,
-    "rice_price": null,
-    "gold_egg_ratio": 322.24,
-    "gold_rice_ratio": null,
-    "errors": []
-  },
-  {
-    "date": "2025-12-28",
-    "timestamp": "2025-12-28T03:43:19.378592",
     "gold_price": 1007.0,
     "egg_price": 3.125,
     "rice_price": null,
